@@ -124,9 +124,9 @@ checksum = "b6d2cec3eae94f9f509c767b45932f1ada8350c4bdb85af2fcab4a3c14807981"
 
 [[package]]
 name = "lini"
-version = "1.1.1"
+version = "1.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "28ecdb8d0a79ffccb5fd2d2a231c40e9648b6c799e934dc5b13c8364b86277b1"
+checksum = "540833916407c413ba90111d38b6031e90ed21c000fb925b76d1909072d0f370"
 dependencies = [
  "clap",
  "libm",
@@ -135,7 +135,7 @@ dependencies = [
 
 [[package]]
 name = "mdbook-lini"
-version = "0.5.6"
+version = "0.5.7"
 dependencies = [
  "lini",
  "serde_json",
